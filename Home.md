@@ -19,3 +19,4 @@
      * If you select parents, parents will receive label too.
      * When receiver scans the barcode on the label, (true for the parent's case too) transaction is completed.
 ![](https://www.draw.io/#G1H6wH7lwNFv-xViMhcdt9Um-h8-4bdkjk)
+
