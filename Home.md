@@ -1,4 +1,4 @@
-![](https://drive.google.com/drive/folders/1GmWJ52jbFJbs6TkJfSBs8vnZYhR0wHJF?usp=sharing)JUDOKA
+JUDOKA
 * Feature
   1. Register
      * Name
