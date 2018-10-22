@@ -18,5 +18,5 @@
      * If you select package then complete handshaking. You will print the label put it on the package.
      * If you select parents, parents will receive label too.
      * When receiver scans the barcode on the label, (true for the parent's case too) transaction is completed.
-![](https://www.draw.io/#G1H6wH7lwNFv-xViMhcdt9Um-h8-4bdkjk)
+[[https://www.draw.io/#G1H6wH7lwNFv-xViMhcdt9Um-h8-4bdkjk]]
 
