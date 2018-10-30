@@ -1,4 +1,4 @@
-![image](judoka/Judoka-design       )
+![](https://github.com/pgupta6/judoka/blob/master/Judoka-design)![image](judoka/Judoka-design       )
 * Feature
   1. Register
      * Name
